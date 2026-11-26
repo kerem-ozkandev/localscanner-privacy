@@ -1,0 +1,17 @@
+:root { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; color:#F8FAFC; background:#090B0E; line-height:1.7; color-scheme: dark; }
+body { margin:0; }
+main { max-width:760px; margin:0 auto; padding:56px 22px 85px; }
+header { border-bottom:1px solid #1E2430; padding-bottom:25px; margin-bottom:33px; }
+.eyebrow { letter-spacing:.12em; text-transform:uppercase; font-size:.75rem; color:#94A3B8; }
+h1 { font-size:clamp(2rem,6vw,3.2rem); line-height:1.12; margin:10px 0 14px; letter-spacing:-.03em; color:#E6CF32; }
+h2 { font-size:1.12rem; margin:31px 0 9px; }
+p,li { font-size:.98rem; color:#CBD5E1; }
+.meta { color:#94A3B8; font-size:.9rem; }
+.language { display:flex; gap:8px; margin-top:20px; }
+button { border:1px solid #2A3140; background:#12161F; color:#F8FAFC; border-radius:9px; padding:8px 15px; cursor:pointer; font:inherit; }
+button[aria-pressed="true"] { background:#E6CF32; color:#090B0E; border-color:#E6CF32; }
+a { color:#E6CF32; }
+.card { display:block; background:#12161F; border:1px solid #1E2430; border-radius:14px; padding:18px 20px; margin:12px 0; text-decoration:none; }
+.card strong { color:#F8FAFC; }
+footer { border-top:1px solid #1E2430; margin-top:40px; padding-top:20px; color:#94A3B8; font-size:.85rem; }
+[hidden] { display:none !important; }
